@@ -54,6 +54,7 @@ For the past **5+ years** I've been building full-stack and integration solution
 | 🔌 **[mcp-data-server](https://github.com/noor-sabek/mcp-data-server)** | A small, exemplary MCP server in TypeScript: four clean read-only tools over a public countries dataset. My reference shape for exposing data to agents. |
 | 📊 **[dashboard-portal](https://github.com/noor-sabek/dashboard-portal)** | A full-stack operations dashboard: Angular front end + a zero-dependency Node API over demo data — summary cards, a weekly chart, filterable status views. |
 | 🎓 **[learning-analytics](https://github.com/noor-sabek/learning-analytics)** | A data-science notebook (Python/pandas) on a public student-performance dataset — and an honest one: prep courses are associated with +7.6 points, background gaps are bigger, and no causal claims are made. |
+| 🩺 **[skin-cancer-medical-imaging](https://github.com/noor-sabek/skin-cancer-medical-imaging)** | My AI Engineering course final project (team project with Zamir Magidin and Dima): skin-cancer image classification from a Kaggle competition under severe class imbalance — CNN ensembles and augmentation over 293 positive vs 5,000 negative labeled images. PyTorch. |
 
 > Each project has a plain-language **RUN.md** — if you can open a terminal, you can run everything here in a few minutes.
 
